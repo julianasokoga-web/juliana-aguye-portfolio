@@ -10,31 +10,31 @@ const experience = [
   {
     role: 'Telehealth / Healthcare Professional',
     organisation: 'Mobihealth',
-    period: '2026 – Present',
+    period: 'Nov 2026 – Present',
     detail: 'Supporting access to healthcare through telehealth engagement, health education, patient support and community outreach activities.'
   },
   {
     role: 'Registered Nurse – Internship',
     organisation: 'Alliance Hospital, Abuja',
-    period: '2025 – 2026',
+    period: 'Oct 2025 – Nov 2026',
     detail: 'Provided patient-centred bedside nursing support, patient assessment, vital-sign monitoring, medication support, clinical documentation and infection prevention in a hospital setting.'
   },
   {
     role: 'Home Care Nurse',
     organisation: 'Chezy Care Agency',
-    period: '2024 – 2025',
+    period: 'Dec 2024 – May 2025',
     detail: 'Delivered individualised home-based nursing care, supported activities of daily living and assisted with wound, PEG and tracheostomy care.'
   },
   {
     role: 'Adaptation Placement Nurse',
     organisation: 'General Hospital, Jos',
-    period: '2024',
+    period: 'Feb – Nov 2024',
     detail: 'Built practical experience across clinical settings, supporting patient monitoring, nursing procedures, documentation and collaborative care.'
   },
   {
     role: 'Nurse Manager',
     organisation: 'Pelicam Pharmacy and Store',
-    period: '2024',
+    period: 'Aug 2024',
     detail: 'Supported day-to-day nursing and healthcare operations, client guidance and safe service delivery.'
   },
 ]
