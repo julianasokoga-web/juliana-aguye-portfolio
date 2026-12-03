@@ -85,7 +85,7 @@ function App() {
           </div>
           <div className="portrait-wrap">
             <div className="portrait-card">
-              <div className="portrait-placeholder"><div className="portrait-initials">JA</div><div className="portrait-caption">Professional portrait<br /><small>Your photograph will go here</small></div></div>
+              <div className="portrait-placeholder"><img src="/images/profile.jpg.jpg" alt="Juliana Emmanuela Aguye" className="profile-photo" /><div className="portrait-caption">Juliana Emmanuela Aguye<br /><small>Registered Nurse</small></div></div>
               <div className="portrait-seal"><HeartPulse size={23} /><span>CARE WITH<br />COMPASSION</span></div>
             </div>
             <div className="hero-note"><span>01</span><div><strong>People first.</strong><small>Always.</small></div></div>
