@@ -80,7 +80,7 @@ function App() {
             <p className="eyebrow light"><span /> REGISTERED NURSE · HEALTHCARE PROFESSIONAL</p>
             <h1>Compassionate care.<br /><em>Meaningful impact.</em></h1>
             <p className="hero-copy">I’m Juliana Emmanuela Aguye, a Registered Nurse passionate about quality patient care, accessible healthcare and healthier communities.</p>
-            <div className="hero-actions"><a className="button button-gold" href="#about">Explore my profile <ArrowDown size={16} /></a><a className="button button-outline" href="#contact">Contact me <ArrowUpRight size={16} /></a><a className="button button-outline" href="/documents/Juliana_Emmanuela_Aguye_Public_CV.pdf" download>Download CV <ArrowUpRight size={16} /></a></div>
+            <div className="hero-actions"><a className="button button-gold" href="#about">Explore my profile <ArrowDown size={16} /></a><a className="button button-outline" href="#contact">Contact me <ArrowUpRight size={16} /></a><a className="button button-outline" href="/images/Juliana_Emmanuela_Aguye_Public_CV.pdf" download>Download CV <ArrowUpRight size={16} /></a></div>
             <div className="hero-meta"><span><MapPin size={15} /> Nigeria · Open to international opportunities</span><span className="availability"><i /> Open to opportunities</span></div>
           </div>
           <div className="portrait-wrap">
